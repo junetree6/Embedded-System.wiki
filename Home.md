@@ -40,7 +40,8 @@ Raspberry Pi는 Linux와 Python, 파일 시스템, 네트워크 등을 사용할
 
 Arduino MCU와 Raspberry Pi SBC는 역할에 차이가 있으며, Raspberry Pi는 Linux 기반의 운영체제를 사용할 수 있는 것이 특징입니다.
 
-![Arduino MCU와 Raspberry Pi SBC 비교](이미지-삽입)
+![Arduino MCU와 Raspberry Pi SBC 비교]
+<img width="1253" height="696" alt="image" src="https://github.com/user-attachments/assets/2c4bbd14-7c37-4106-863b-7133093a2468" />
 
 ---
 
@@ -123,7 +124,9 @@ PC와 비슷한 Linux와 Python 개발 환경을 제공하며, GPIO를 통해 �
 * Git 및 AI 활용 가능
 * 다양한 문서와 커뮤니티 제공
 
-![Raspberry Pi 활용 분야](이미지-삽입)
+![Raspberry Pi 활용 분야]
+<img width="1221" height="693" alt="image" src="https://github.com/user-attachments/assets/1bb5e073-ee39-4fa2-8ab1-67acb5d16097" />
+
 
 ---
 
@@ -156,7 +159,9 @@ SoC는 CPU, GPU, 메모리 제어기 등의 주요 기능을 하나의 칩에 �
 
 특히 microSD에 데이터가 기록되는 중에 전원을 끄면 파일 시스템이나 데이터가 손상될 수 있으므로 주의해야 합니다.
 
-![Raspberry Pi 4 하드웨어 구성](이미지-삽입)
+![Raspberry Pi 4 하드웨어 구성]
+<img width="1271" height="685" alt="image" src="https://github.com/user-attachments/assets/324df234-bbcb-4ee7-98cf-5aa1071632f5" />
+
 
 ---
 
@@ -202,7 +207,9 @@ SSH를 활성화하면 다음 주부터 원격 접속을 사용할 수 있습니
 
 microSD에 OS를 기록하는 과정에서는 기록 대상이 정확한지 확인하고, 완료되기 전에 microSD를 제거하지 않아야 합니다.
 
-![Raspberry Pi OS 설치 과정](이미지-삽입)
+![Raspberry Pi OS 설치 과정]
+<img width="1290" height="594" alt="image" src="https://github.com/user-attachments/assets/499ae331-4991-48bb-bb8d-5987d567a829" />
+
 
 ---
 
@@ -222,7 +229,9 @@ Raspberry Pi의 GPIO를 사용할 때는 전압과 회로 연결에 주의해야
 8. microSD에 기록하는 중에는 전원을 제거하지 않습니다.
 9. 시스템을 정상적으로 종료한 후 전원을 분리합니다.
 
-![GPIO 안전 수칙](이미지-삽입)
+![GPIO 안전 수칙]
+<img width="1259" height="709" alt="image" src="https://github.com/user-attachments/assets/0640b842-b24f-4617-9832-415c25f6393b" />
+
 
 ---
 
