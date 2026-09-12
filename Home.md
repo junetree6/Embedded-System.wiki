@@ -17,7 +17,8 @@
 
 임베디드 시스템은 제품의 특정 기능을 수행하기 때문에 전용 컴퓨터의 특성을 가지고 있습니다.
 
-![범용 컴퓨터와 전용 컴퓨터 비교](이미지-삽입)
+![범용 컴퓨터와 전용 컴퓨터 비교]
+<img width="1231" height="676" alt="image" src="https://github.com/user-attachments/assets/628a9c86-35ec-42db-9861-e0e3f72ec9b0" />
 
 ---
 
